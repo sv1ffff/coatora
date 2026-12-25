@@ -91,8 +91,8 @@ export default function Hero() {
             width={1700}
             height={633}
           />
-          <span className="card-tag absolute left-[44%] top-[14%] text-white/80">Self-healing PPF</span>
-          <span className="card-tag absolute bottom-[26%] left-[16%] text-white/80">40% heat-rejection tint</span>
+          <span className="card-tag absolute left-[50%] top-[6%] text-white/80">Self-healing PPF</span>
+          <span className="card-tag absolute bottom-[14%] left-[6%] text-white/80">40% heat-rejection tint</span>
         </div>
       </div>
 

@@ -15,7 +15,7 @@ const interTight = Inter_Tight({
   display: "swap",
 });
 
-const siteUrl = "https://coatora.pages.dev";
+const siteUrl = "https://coatora.saiff.cyou";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
